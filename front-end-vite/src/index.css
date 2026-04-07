@@ -1,0 +1,9 @@
+/* copiei do site */
+
+@tailwind base; 
+@tailwind components;
+@tailwind utilities;
+
+* {
+    min-width: 0;
+}
